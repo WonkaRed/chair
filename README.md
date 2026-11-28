@@ -1,5 +1,7 @@
 # $CHAIR
 
+> **No longer maintained.** Built for the NEAR HACKATHON (November 2026). The testnet demo services behind it have been shut down, so live parts of the demo page may not respond. The code is kept here as a read-only archive.
+
 An AI runs this memecoin's central bank. The contract keeps it on a leash.
 
 ![The $CHAIR page: the AI's newest minutes, the rate in force and the contract refusing a rate past its limit](web/site/og.png)
